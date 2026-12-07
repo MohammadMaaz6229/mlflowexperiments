@@ -74,6 +74,7 @@ if __name__ == "__main__":
         predictions = lr.predict(train_x)
         signature = infer_signature(train_x, predictions)
 
+
         mlflow.sklearn.log_model(
             lr,
             name="model",
